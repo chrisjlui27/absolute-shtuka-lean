@@ -1,4 +1,4 @@
-import QSandbox.Liouville
+import QSandbox.Sharpness
 import QSandbox.HabiroNoGo
 open QSandbox
 #print axioms qint_add
@@ -24,4 +24,5 @@ open QSandbox
 #print axioms qabc_conditional'
 #print axioms habiro_no_escape
 #print axioms habiro_wronskian_eval_one_eq_zero
-#print axioms exists_frobenius_mult_of_abc
+#print axioms trivialF_eval_dvd
+#print axioms exists_frobenius_mult_iff
