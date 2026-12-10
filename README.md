@@ -62,6 +62,7 @@ How to read this honestly: D may depend on the triple. If it does, the hypothese
 | `qabc_of_mu` | μ_s(F) ≥ log(abc/R), log\|F(1)\| ≤ log K + log ab + ε log c ⇒ (1−ε) log c ≤ log K + log R | the memo's interface Prop, log form |
 | `trunc_frobenius_mult` | (Trunc) ⇒ the Wronskian vanishes at every Frobenius-pullback point | (Trunc) is exactly Frobenius multiplicity |
 | `qabc_conditional'` | §6 re-proved as `trunc_frobenius_mult` + Liouville + (Ar) | factorization of the old proof |
+| `exists_frobenius_mult_of_abc` | converse: c^(1−ε) ≤ K·rad a·rad b·rad c ⇒ F = ∏ dropped Φ_{p^k} meets all three hypotheses | **the interface is equivalent to abc**, so Liouville alone cannot force it |
 
 What this changes: (NV) and (Ar) are now hypotheses on a single polynomial F, with D gone. Liouville supplies the lower bound \|F(1)\| ≥ abc/rad for free, so (Ar) is the only Archimedean input left, and it is a pure upper bound. The open problem is to construct F: Frobenius-pullback multiplicity, F(1) ≠ 0, and \|F(1)\| ≤ K·a·b·c^ε. Liouville also shows (Ar) cannot be weakened: with the Frobenius multiplicity in place, \|F(1)\| ≥ abc/rad always holds.
 
