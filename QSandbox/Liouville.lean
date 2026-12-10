@@ -223,7 +223,6 @@ theorem qabc_of_frobenius_mult (F : ℤ[X]) {a b c : ℕ} (ha : 0 < a) (hb : 0 <
     exact le_of_mul_le_mul_left this hab0
   have hcε : (0 : ℝ) < (c : ℝ) ^ ε := Real.rpow_pos_of_pos hc0 ε
   rw [Real.rpow_sub hc0, Real.rpow_one, div_le_iff₀ hcε]
-  push_cast
   linarith
 
 /-- **The memo's interface `Prop`, log form.** If some `F` with `F(1) ≠ 0` has weighted
@@ -231,7 +230,7 @@ multiplicity `μ_s(F) ≥ log(abc / R)` and `log|F(1)| ≤ log K + log(ab) + ε 
 `(1 - ε) log c ≤ log K + log R`. With `R = rad(abc)` this is abc(ε). The multiplicity may sit at
 any prime-power points in `s` and with any order; Liouville is the only positivity used. -/
 theorem qabc_of_mu (F : ℤ[X]) (s : Finset ℕ) (hNV : F.eval 1 ≠ 0) {a b c R K ε : ℝ}
-    (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hR : 0 < R) (hK : 0 < K)
+    (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hR : 0 < R)
     (hmu : Real.log (a * b * c / R) ≤ mu s F)
     (hAr : Real.log |((F.eval 1 : ℤ) : ℝ)| ≤ Real.log K + Real.log (a * b) + ε * Real.log c) :
     (1 - ε) * Real.log c ≤ Real.log K + Real.log R := by
