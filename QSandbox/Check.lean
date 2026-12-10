@@ -1,4 +1,5 @@
 import QSandbox.Liouville
+import QSandbox.HabiroNoGo
 open QSandbox
 #print axioms qint_add
 #print axioms prod_eval_one_cyclotomic
@@ -21,3 +22,5 @@ open QSandbox
 #print axioms qabc_of_mu
 #print axioms trunc_frobenius_mult
 #print axioms qabc_conditional'
+#print axioms habiro_no_escape
+#print axioms habiro_wronskian_eval_one_eq_zero

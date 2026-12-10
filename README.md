@@ -46,7 +46,11 @@ How to read this honestly: D may depend on the triple. If it does, the hypothese
 - **Any derivation of ℚ[q]** is g·d/dq. Killing Φ_{p²} forces Φ_{p²} ∣ g for every p. The degree p(p−1) grows, so g = 0.
 - **Open question this raises (not checked):** Does the Habiro ring, or another completion of ℤ[q], have a nonzero element divisible by every Φ_{p²}? If Habiro's injectivity results for infinite sets of roots of unity apply, it may not. In that case the truncating operator must be a non-derivation, such as a Frobenius-twisted (Buium-style) operator, or it must live on an Archimedean or analytic version.
 
-## §10 Cyclotomic Liouville inequality (`QSandbox/Liouville.lean`, Dec 10, 2026)
+## §10 Habiro no-escape (`QSandbox/HabiroNoGo.lean`, track 5 thread)
+
+`habiro_no_escape`: for any ℤ[q]-algebra R whose elements evaluate at q = 1 and q = ζ_{p²} through polynomials (true for the Habiro ring by definition), a derivation D with Φ_{p²} ∣ D Φ_{p²} for all p has (D q)(1) = 0, so `habiro_wronskian_eval_one_eq_zero`: the Wronskian vanishes at q = 1 and (NV) fails. Details: `research/track5-derivative/habiro-fact-verification.md`.
+
+## §11 Cyclotomic Liouville inequality (`QSandbox/Liouville.lean`, Dec 10, 2026)
 
 | Lean name | Statement | Role |
 |---|---|---|

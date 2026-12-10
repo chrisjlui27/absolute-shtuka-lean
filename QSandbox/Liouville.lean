@@ -1,5 +1,5 @@
 /-
-§10 Cyclotomic Liouville inequality and the Frobenius-multiplicity form of conditional abc.
+§11 Cyclotomic Liouville inequality and the Frobenius-multiplicity form of conditional abc.
 
 For f ∈ ℤ[q] with f(1) ≠ 0:
   log |f(1)| ≥ ∑_n ord_{Φ_n}(f) · Λ(n)                    (`liouville_log`)
